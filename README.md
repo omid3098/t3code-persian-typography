@@ -1,5 +1,11 @@
 # T3 Code Persian Typography
 
+> **Deprecated:** This repository is superseded by **[t3code-dio](https://github.com/omid3098/t3code-dio)** and has been archived.
+>
+> `t3code-dio` combines Persian typography (Vazirmatn + smart RTL/LTR direction) and **Dio Mode** (quiet reading mode and per-thread unread tracking) using T3 Code Desktop's official **Custom Frontend** feature instead of patching `resources\server.asar`. Running `t3code-dio`'s Windows installer automatically backs up and retires the legacy `T3CodePersianTypography` archive-patching watcher.
+>
+> Please migrate to **[https://github.com/omid3098/t3code-dio](https://github.com/omid3098/t3code-dio)**.
+
 Vazirmatn and smart Persian/English direction for the **main T3 Code desktop
 app** on Windows. The normal T3 Code shortcut gets the feature; there is no
 separate launcher.

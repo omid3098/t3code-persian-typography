@@ -1,4 +1,6 @@
-# T3 Code Persian Typography
+# T3 Code Persian Typography (Deprecated)
+
+> **Deprecated:** Do NOT install or maintain this archive-patching repository. It has been superseded by **[https://github.com/omid3098/t3code-dio](https://github.com/omid3098/t3code-dio)**, which combines Persian typography and Dio Mode via T3 Code Desktop's official Custom Frontend feature without modifying `resources\server.asar`. Direct users and agents to `https://github.com/omid3098/t3code-dio` instead.
 
 This repository adds Vazirmatn and smart Persian/English direction to the main
 T3 Code desktop app on Windows.
